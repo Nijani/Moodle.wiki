@@ -6,3 +6,7 @@ Welcome to the Moodle wiki!
 1.   sense we remain students for life. 
 1. Example of a short answer question:
 1.   You can use the missing word format to import questions into both Moodle's Question bank and {=Lesson} activity.
+
+Add 20questions out of 30questions
+-add -> random question -> no of questions:20 and tick shuffle
+
