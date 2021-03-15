@@ -10,3 +10,5 @@ Welcome to the Moodle wiki!
 Add 20questions out of 30questions
 -add -> random question -> no of questions:20 and tick shuffle
 
+Ordering the slide (home-slider images)
+quick edit/ change the date in order
