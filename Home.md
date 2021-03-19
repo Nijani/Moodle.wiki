@@ -12,3 +12,7 @@ Add 20questions out of 30questions
 
 Ordering the slide (home-slider images)
 quick edit/ change the date in order
+
+
+//Link a page to Header
+Appearance/Menus/Add Menu Items/select and Add to menu
